@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit cache/state
+.streamlit/cache/
+.streamlit/state/
+
+# OS
+.DS_Store
+
+# Local secrets (never commit)
+.streamlit/secrets.toml
